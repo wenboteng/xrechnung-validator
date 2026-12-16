@@ -1,5 +1,7 @@
 # XRechnung / ZUGFeRD validator — free API, CLI, and MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-wenboteng-xrechnung-validator-4ac34dea/badge.svg)](https://www.tensorblock.co/mcp/servers/github-wenboteng-xrechnung-validator-4ac34dea)
+
 Client tools for the free, keyless validator at [checkxrechnung.com](https://checkxrechnung.com). Send one XRechnung XML file (UBL or CII) or a ZUGFeRD PDF and get EN 16931 / XRechnung rule results back. The API runs the KoSIT validator with the official XRechnung configuration.
 
 This repository is only the public client: CLI, MCP server, OpenAPI copy, samples, and examples. It does not contain the validator engine.

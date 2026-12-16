@@ -1,5 +1,7 @@
 # xrechnung-validator-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-wenboteng-xrechnung-validator-4ac34dea/badge.svg)](https://www.tensorblock.co/mcp/servers/github-wenboteng-xrechnung-validator-4ac34dea)
+
 Stdio MCP server, package version 0.2.1. Tools:
 
 - `validate_xrechnung` uploads an XRechnung XML file (UBL or CII) or a ZUGFeRD PDF to `POST https://checkxrechnung.com/v1/validate` (`file_path` or `xml`).
